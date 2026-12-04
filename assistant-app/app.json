@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "مساعدي",
+    "slug": "assistant-app",
+    "scheme": "assistant",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "يستخدم التطبيق الميكروفون لتحويل كلامك إلى نص.",
+          "speechRecognitionPermission": "يستخدم التطبيق التعرف على الكلام لكتابة رسائلك."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "يستخدم التطبيق الكاميرا لتحليل الصور التي تلتقطها.",
+          "photosPermission": "يستخدم التطبيق المعرض لتحليل الصور التي تختارها."
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "يستخدم التطبيق Face ID لفتح القفل."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "extra": {
+      "supportsRTL": true
+    },
+    "android": {
+      "allowBackup": false,
+      "package": "com.example.assistant"
+    },
+    "version": "1.0.0",
+    "ios": {
+      "bundleIdentifier": "com.example.assistant"
+    }
+  }
+}

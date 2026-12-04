@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "مساعدي",
+    "slug": "assistant-app",
+    "scheme": "assistant",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "يستخدم التطبيق الميكروفون لتحويل كلامك إلى نص.",
+          "speechRecognitionPermission": "يستخدم التطبيق التعرف على الكلام لكتابة رسائلك."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "يستخدم التطبيق الكاميرا لتحليل الصور التي تلتقطها.",
+          "photosPermission": "يستخدم التطبيق المعرض لتحليل الصور التي تختارها."
+        }
+      ]
+    ],
+    "extra": {
+      "supportsRTL": true
+    }
+  }
+}
